@@ -1,0 +1,6 @@
+{
+  "name": "Ibrahim Law Clinic - Client & Tax Management",
+  "description": "Client intake, CNIC expiry tracking, PKR fee ledger, and tax return season recall system for Ibrahim Law Clinic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
